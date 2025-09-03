@@ -1,0 +1,28 @@
+@page
+@model Educbank.School.Web.Pages.Class.CreateClassModel
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Educbank.School.Localization
+@using Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.TagHelpers.Modal
+@inject IHtmlLocalizer<SchoolResource> L
+@{
+    Layout = null;
+}
+<form method="post" action="@Url.Page("/Class/ClassModal")" id="class-form">
+    <abp-modal>
+        <abp-modal-header title="Nova Turma"></abp-modal-header>
+        <abp-modal-body>
+            <abp-input id="Class_Name" asp-for="Class.Nome"/>
+            <abp-select id="Class_ColaboradoresIds" asp-for="Class.Colaboradores"
+                        asp-items="Model.Colaboradores"
+                        multiple="true"
+                        label="Colaboradores"/>
+
+            <abp-select id="Class_DisciplinasIds" asp-for="Class.Disciplinas"
+                        asp-items="Model.Disciplinas"
+                        multiple="true"
+                        label="Disciplinas"/>
+        </abp-modal-body>
+        <abp-modal-footer buttons="@AbpModalButtons.Save | @AbpModalButtons.Cancel">
+        </abp-modal-footer>
+    </abp-modal>
+</form>

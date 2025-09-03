@@ -1,0 +1,23 @@
+﻿@page
+@model Educbank.School.Web.Pages.IndexModel
+@using Educbank.School.Web.Menus
+@using Volo.Abp.AspNetCore.Mvc.UI.Layout
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Educbank.School.Localization
+@using Volo.Abp.Users
+@inject IPageLayout PageLayout
+@inject IHtmlLocalizer<SchoolResource> L
+@inject ICurrentUser CurrentUser
+@{
+    ViewBag.PageTitle = L["Home"];
+    PageLayout.Content.MenuItemName = SchoolMenus.Home;
+    // Layout = "Shared/_Layout";
+}
+
+<abp-style-bundle>
+    <abp-style src="/Pages/Index.css" />
+</abp-style-bundle>
+
+<div class="fullscreen-image-container">
+    <img src="images/logo/leptonxlite/wallpapper.png" class="fullscreen-image" />
+</div>

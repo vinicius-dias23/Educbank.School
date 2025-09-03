@@ -1,0 +1,39 @@
+:root .lpx-brand-logo {
+    --lpx-logo: url('/images/logo/leptonxlite/logo-light.png');
+    --lpx-logo-icon: url('/images/logo/leptonxlite/logo-light-thumbsfdfdsfdsnail2.png');
+}
+:root .abp-account-layout .lpx-brand-logo{
+    --lpx-logo: url('/images/logo/leptonxlite/logo-dark2.png');
+}
+
+link[rel="icon"] {
+    content: url('favicon.ico');
+}
+
+.lpx-nav {
+    background-color: #002A3A;
+}
+
+.lpx-sidebar .lpx-logo-container {
+    background-color: #002A3A;
+}
+
+.lpx-sidebar-container .lpx-sidebar .lpx-nav .lpx-nav-menu {
+    background: #002A3A;
+}
+
+.lpx-nav-menu .lpx-menu-item-link .lpx-menu-item-icon .lpx-icon {
+    color: #AE9EFF;
+}
+
+.lpx-nav-menu .lpx-menu-item-link.selected, .lpx-nav-menu .lpx-menu-item-link.expanded {
+    background-color: #5937b49e;
+}
+
+.lpx-nav-menu .lpx-inner-menu-item .lpx-menu-item-link.selected, .lpx-nav-menu .lpx-inner-menu-item .lpx-menu-item-link:hover {
+    background-color: #5937b49e;
+}
+
+.lpx-nav-menu .lpx-menu-item-link.selected .lpx-menu-item-icon, .lpx-nav-menu .lpx-menu-item-link.selected .dd-icon, .lpx-nav-menu .lpx-menu-item-link.expanded .lpx-menu-item-icon, .lpx-nav-menu .lpx-menu-item-link.expanded .dd-icon{
+    color: #AE9EFF;
+}

@@ -1,0 +1,105 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.1.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.1.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.1.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.1.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.1.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.1.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.1.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.1.1",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "Educbank.School.Application": {
+      "path": "src/Educbank.School.Application/Educbank.School.Application.abppkg",
+      "folder": "src"
+    },
+    "Educbank.School.Application.Tests": {
+      "path": "test/Educbank.School.Application.Tests/Educbank.School.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Educbank.School.MongoDB": {
+      "path": "src/Educbank.School.MongoDB/Educbank.School.MongoDB.abppkg",
+      "folder": "src"
+    },
+    "Educbank.School.MongoDB.Tests": {
+      "path": "test/Educbank.School.MongoDB.Tests/Educbank.School.MongoDB.Tests.abppkg",
+      "folder": "test"
+    },
+    "Educbank.School.Domain.Shared": {
+      "path": "src/Educbank.School.Domain.Shared/Educbank.School.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Educbank.School.Application.Contracts": {
+      "path": "src/Educbank.School.Application.Contracts/Educbank.School.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Educbank.School.HttpApi": {
+      "path": "src/Educbank.School.HttpApi/Educbank.School.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Educbank.School.HttpApi.Client": {
+      "path": "src/Educbank.School.HttpApi.Client/Educbank.School.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Educbank.School.Web": {
+      "path": "src/Educbank.School.Web/Educbank.School.Web.abppkg",
+      "folder": "src"
+    },
+    "Educbank.School.Web.Tests": {
+      "path": "test/Educbank.School.Web.Tests/Educbank.School.Web.Tests.abppkg",
+      "folder": "test"
+    },
+    "Educbank.School.TestBase": {
+      "path": "test/Educbank.School.TestBase/Educbank.School.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Educbank.School.Domain.Tests": {
+      "path": "test/Educbank.School.Domain.Tests/Educbank.School.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Educbank.School.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Educbank.School.HttpApi.Client.ConsoleTestApp/Educbank.School.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "Educbank.School.DbMigrator": {
+      "path": "src/Educbank.School.DbMigrator/Educbank.School.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "Educbank.School.Domain": {
+      "path": "src/Educbank.School.Domain/Educbank.School.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

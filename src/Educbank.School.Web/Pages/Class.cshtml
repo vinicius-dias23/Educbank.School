@@ -1,0 +1,28 @@
+﻿@page
+@model Educbank.School.Web.Pages.Class.CreateClassModel
+@using Educbank.School.Web.Menus
+@using Volo.Abp.AspNetCore.Mvc.UI.Layout
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Educbank.School.Localization
+@inject IPageLayout PageLayout
+@inject IHtmlLocalizer<SchoolResource> L
+@{
+    ViewBag.PageTitle = L["Class"];
+    PageLayout.Content.MenuItemName = SchoolMenus.Class;
+}
+
+
+<h2>@L["Classes"]</h2>
+
+<abp-button class="btn-info" id="new-class">+ @L["NewClass"]</abp-button>
+<br />
+<br />
+<br />
+<abp-table id="table-class">
+    <thead>
+    <th>@L["Name"]</th>
+    <th>@L["Employees"]</th>
+    <th>@L["Subjects"]</th>
+    <th>@L["Actions"]</th>
+    </thead>
+</abp-table>

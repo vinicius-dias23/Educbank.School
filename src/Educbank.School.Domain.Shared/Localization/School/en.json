@@ -1,0 +1,32 @@
+{
+  "Culture": "en",
+  "Texts": {
+    "AppName": "Educbank Schools",
+    "Menu:Home": "Home",
+    "LongWelcomeMessage": "Welcome to the application. This is a startup project based on the ABP framework. For more information visit",
+    "Welcome": "Welcome",
+    "Employee": "Employee",
+    "Employees": "Employees",
+    "NewEmployee": "New Employee",
+    "CreateNewEmployee": "Create New Employee",
+    "FullName": "Full Name",
+    "Cpf": "CPF",
+    "DateBirth": "Date Birth",
+    "StartedDate": "Started Date",
+    "Positon": "Positon",
+    "Actions": "Actions",
+    "Subject": "Subject",
+    "Subjects": "Subjects",
+    "NewSubject": "New Subject",
+    "CreateNewSubject": "Create New Subject",
+    "Name": "Name",
+    "Description": "Description",
+    "Class": "Class",
+    "Classes": "Classes",
+    "NewClass": "New Class",
+    "CreateNewClass": "Create New Class",
+    "ImportFile": "Import File",
+    "Submit": "Submit",
+    "Exams": "Exams"
+  }
+}

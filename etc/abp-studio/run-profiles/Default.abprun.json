@@ -1,0 +1,15 @@
+﻿{
+  "applications": {
+    "Educbank.School.Web": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:44368",
+      "path": "../../../src/Educbank.School.Web/Educbank.School.Web.csproj",
+      "kubernetesService": ".*-web$",
+      "healthCheckEndpoint": "/health-status",
+      "healthUiEndpoint": "/health-ui",
+      "execution": {
+        "order": 2
+      }
+    }
+  }
+}

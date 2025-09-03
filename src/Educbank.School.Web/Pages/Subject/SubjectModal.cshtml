@@ -1,0 +1,22 @@
+@page
+@using Educbank.School.Localization
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.TagHelpers.Modal
+@model Educbank.School.Web.Pages.Subject.SubjectModal
+@inject IHtmlLocalizer<SchoolResource> L
+@{
+    
+    ViewBag.PageTitle = L["Subject"];
+    Layout = null;
+}
+<form method="post" action="@Url.Page("/Subject/SubjectModal")" id="subject-form">
+    <abp-modal>
+        <abp-modal-header title="Nova Disciplina"></abp-modal-header>
+        <abp-modal-body>
+            <abp-input id="Subject_Name" asp-for="Subject.Nome"/>
+            <abp-input id="Subject_Descricao" asp-for="Subject.Descricao"/>
+        </abp-modal-body>
+        <abp-modal-footer buttons="@AbpModalButtons.Save | @AbpModalButtons.Cancel">
+        </abp-modal-footer>
+    </abp-modal>
+</form>

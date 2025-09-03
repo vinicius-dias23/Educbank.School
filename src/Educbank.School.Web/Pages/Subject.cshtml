@@ -1,0 +1,26 @@
+﻿@page
+@model Educbank.School.Web.Pages.Subject.CreateSubjectModel
+@using Educbank.School.Web.Menus
+@using Volo.Abp.AspNetCore.Mvc.UI.Layout
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Educbank.School.Localization
+@inject IPageLayout PageLayout
+@inject IHtmlLocalizer<SchoolResource> L
+@{
+    ViewBag.PageTitle = L["Subject"];
+    PageLayout.Content.MenuItemName = SchoolMenus.Subject;
+}
+
+
+<h2>@L["Subjects"]</h2>
+<abp-button class="btn-info" id="new-subject">+ @L["NewSubject"]</abp-button>
+<br />
+<br />
+<br />
+<abp-table id="table-subject">
+    <thead>
+    <th>@L["Name"]</th>
+    <th>@L["Description"]</th>
+    <th>@L["Actions"]</th>
+    </thead>
+</abp-table>

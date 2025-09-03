@@ -1,0 +1,23 @@
+@page
+@model Educbank.School.Web.Pages.Employee.CreateEmployeeModel
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Educbank.School.Localization
+@using Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.TagHelpers.Modal
+@inject IHtmlLocalizer<SchoolResource> L
+@{
+    Layout = null;
+}
+<form method="post" action="@Url.Page("/Employee/EmployeeModal")" id="employee-form">
+    <abp-modal>
+        <abp-modal-header title="Novo Colaborador"></abp-modal-header>
+        <abp-modal-body>
+            <abp-input id="Employee_Name" asp-for="Employee.Nome"/>
+            <abp-input id="Employee_Cpf" asp-for="Employee.Cpf"/>
+            <abp-input id="Employee_DateBirth" asp-for="Employee.DataNascimento"/>
+            <abp-input id="Employee_ReleaseDate" asp-for="Employee.DataInicio"/>
+            <abp-input id="Employee_Position" asp-for="Employee.Cargo"/>
+        </abp-modal-body>
+        <abp-modal-footer buttons="@AbpModalButtons.Save | @AbpModalButtons.Cancel">
+        </abp-modal-footer>
+    </abp-modal>
+</form>

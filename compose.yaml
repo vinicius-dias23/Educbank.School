@@ -1,0 +1,20 @@
+﻿version: "3.8"
+services:
+  minio:
+    image: quay.io/minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin # Change this to a strong username
+      MINIO_ROOT_PASSWORD: minioadmin # Change this to a strong password
+    volumes:
+      - minio_data:/data # This will persist your data
+    ports:
+      - "9000:9000" # MinIO API port
+      - "9001:9001" # MinIO Console port
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+volumes:
+  minio_data: {}

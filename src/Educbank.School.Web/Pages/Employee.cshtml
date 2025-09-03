@@ -1,0 +1,34 @@
+﻿@page
+@model Educbank.School.Web.Pages.Employee.CreateEmployeeModel
+@using Educbank.School.Web.Menus
+@using Volo.Abp.AspNetCore.Mvc.UI.Layout
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Educbank.School.Localization
+@inject IPageLayout PageLayout
+@inject IHtmlLocalizer<SchoolResource> L
+@{
+    ViewBag.PageTitle = L["Employee"];
+    PageLayout.Content.MenuItemName = SchoolMenus.Employee;
+}
+
+<abp-style-bundle>
+    <abp-style src="/Pages/Index.css" />
+</abp-style-bundle>
+
+
+<h2>@L["Employees"]</h2>
+<abp-button class="btn-info" id="teste">+ @L["NewEmployee"]</abp-button>
+<br />
+<br />
+<br />
+<abp-table id="table">
+    <thead>
+    <th>@L["FullName"]</th>
+    <th>@L["Cpf"]</th>
+    <th>@L["DateBirth"]</th>
+    <th>@L["StartedDate"]</th>
+    <th>@L["Positon"]</th>
+    <th>@L["Actions"]</th>
+    </thead>
+    
+</abp-table>

@@ -1,0 +1,6 @@
+{
+  "culture": "pt-BR",
+  "texts": {
+    "Exception:400:ClassAlreadyExists": "Turma já existe" 
+  }
+}

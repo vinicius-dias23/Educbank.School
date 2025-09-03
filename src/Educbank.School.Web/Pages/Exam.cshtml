@@ -1,0 +1,18 @@
+@page
+@model Educbank.School.Web.Pages.Subject.CreateSubjectModel
+@using Educbank.School.Web.Menus
+@using Volo.Abp.AspNetCore.Mvc.UI.Layout
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Educbank.School.Localization
+@inject IPageLayout PageLayout
+@inject IHtmlLocalizer<SchoolResource> L
+@{
+    ViewBag.PageTitle = L["Exam"];
+    PageLayout.Content.MenuItemName = SchoolMenus.Exam;
+}
+<form id="uploadForm" enctype="multipart/form-data">
+    <input type="file" id="fileInput" name="file" />
+    <button type="submit" class="btn btn-primary">@L["Submit"]</button>
+</form>
+<table id="filesTable" class="table mt-3"></table>
+<a href="http://localhost:9001/browser/provas">Acessar arquivos</a>
